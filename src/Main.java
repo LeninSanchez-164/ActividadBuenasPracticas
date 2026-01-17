@@ -12,7 +12,6 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Por favor, introduce un número entero: ");
         int numero = scanner.nextInt();
-        // No cerramos scanner aquí para evitar cerrar System.in si el programa creciera
         return numero;
     }
 
